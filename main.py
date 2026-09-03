@@ -46,7 +46,7 @@ async def on_message(message):
 #@bot.event
 #async def on_message(message):
 
-#    if message.author.id == 272719125678260234:
+#    if message.author.id == :
 #       await message.channel.send("You are boss") 
 
 ###################################################
