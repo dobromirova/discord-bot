@@ -84,7 +84,7 @@ async def welcome(ctx):
 
 @welcome.error
 async def welcome_error(ctx, error):
-    if isinstance(error, commands.MissingRole):
+    if isinstance(error, commands.MissingRole): 
         await ctx.send("You do not have the Subject role.")
 
 
