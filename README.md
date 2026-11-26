@@ -12,8 +12,8 @@ The bot currently supports the following functionalities:
 • User interaction: Responds to messages from specific users.
 
 # Technologies Used
-Python
-Discord API
+- Python
+- Discord API
 
 # Future Improvements
 This project is a work in progress, with additional commands and functionalities planned for future development.
